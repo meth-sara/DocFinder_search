@@ -1,0 +1,8 @@
+
+{
+  "name": "DocFinder - Secure Lost & Found Portal",
+  "description": "A government-grade, privacy-first portal for reuniting owners with lost official documents like NICs, Passports, and Driving Licenses using AI-simulated OCR and smart matching.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
